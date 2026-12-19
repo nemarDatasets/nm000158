@@ -1,4 +1,4 @@
-﻿onset	duration	trial_type	value	sample
+onset	duration	trial_type	value	sample
 2.01	4.0	left_hand	1	1005
 10.004	4.0	right_hand	2	5002
 18.004	4.0	left_hand	1	9002
@@ -12,8 +12,6 @@
 82.002	4.0	left_hand	1	41001
 90.004	4.0	right_hand	2	45002
 98.004	4.0	left_hand	1	49002
-102.182	4.0	right_hand	2	51091
-102.186	4.0	left_hand	1	51093
 106.006	4.0	right_hand	2	53003
 114.004	4.0	left_hand	1	57002
 122.002	4.0	right_hand	2	61001
@@ -39,3 +37,5 @@
 282.042	4.0	right_hand	2	141021
 290.1	4.0	left_hand	1	145050
 298.006	4.0	right_hand	2	149003
+306.086	4.0	left_hand	1	153043
+314.008	4.0	right_hand	2	157004
