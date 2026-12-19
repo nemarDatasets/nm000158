@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Liu, Lv et al. 2023 — EEG datasets of stroke patients (motor imagery)",
-  "description": "EEG recordings from 50 acute stroke patients (1-30 days post-stroke) performing video-guided motor imagery of left- and right-hand grasping. Data were acquired with a wireless 29-channel semi-dry EEG system plus 2 EOG channels at 500 Hz, with 40 trials per patient. This is the first open motor imagery dataset for acute stroke patients, intended for BCI algorithm development and rehabilitation research. Note: the README reports that the recordings of subjects 5, 15 and 49 appear to be near-duplicates of subjects 4, 11 and 47 respectively (an open question pending clarification from the dataset authors); it is recommended to exclude them from cross-subject analyses. No data files were changed.",
-  "methods_description": "Patients sat about 80 cm from a screen and imagined grasping a spherical object with the prompted hand while watching a 4 s video of a gripping motion. Each 8 s trial had an audio instruction stage, a motor imagery stage and a rest stage. EEG was recorded with a ZhenTec NT1 wireless system using semi-dry Ag/AgCl electrodes, CPz reference and FPz ground. Data were baseline-corrected and FIR band-pass filtered at 0.5-40 Hz in EEGLAB.",
+  "description": "EEG recordings from 50 acute stroke patients (1-30 days post-stroke) performing video-guided left- and right-hand grasping motor imagery, collected with a wireless semi-dry 29-channel EEG system. The dataset addresses the scarcity of patient EEG data for brain-computer interface algorithm development and rehabilitation applications. It includes 40 trials per subject (20 per hand), preprocessed with 0.5-40 Hz FIR filtering, and is provided in BIDS format with HED event annotations. Notice: the recordings of subjects 5, 15 and 49 appear to be near-copies of subjects 4, 11 and 47 respectively (open question; clarification from the original authors is pending), so these subjects should be excluded from cross-subject analyses until it is resolved.",
+  "methods_description": "EEG was recorded at 500 Hz from 29 scalp channels plus 2 EOG channels using a ZhenTec NT1 wireless semi-dry Ag/AgCl system referenced to CPz. Patients sat about 80 cm from a screen and imagined grasping a spherical object with the prompted hand during 4 s of video playback, in 8 s trials. Data were baseline-corrected and FIR filtered (0.5-40 Hz) in EEGLAB.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,10 +28,7 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "Stroke",
@@ -45,6 +42,9 @@
     },
     {
       "term": "hand-grip imagery"
+    },
+    {
+      "term": "acute stroke"
     }
   ],
   "related_identifiers": [
@@ -107,5 +107,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "a328aa3420fe29e0bd12c319ff4e49f66804c608159029d5298e38577ac18921"
+  "source_hash": "6d3e089a2da71590bbf8801bd25fda71d0857b4e7a67b4dde9acee0144c4a65c"
 }
