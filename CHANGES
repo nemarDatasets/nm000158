@@ -1,3 +1,9 @@
+1.0.6 2026-12-19
+  - Corrected `events.tsv` for participants 20 and 43 (`sub-20/ses-0/eeg/sub-20_ses-0_task-imagery_run-0_events.tsv`
+    and `sub-43/ses-0/eeg/sub-43_ses-0_task-imagery_run-0_events.tsv`) to match the corrected upstream event decoding
+    in MOABB develop (removing spurious mid-recording triggers and restoring the final two trials at 306 s and 314 s).
+  - Original v1.0.5 event tables are archived unchanged under `sourcedata/events-1.0.5/`. No EEG signal files changed.
+
 1.0.5 2026-10-16
   - sourcedata: added files/38516078 (task-motor-imagery_electrodes.tsv, 761 bytes) and
     files/38516084 (task-motor-imagery_events.tsv, 3,732 bytes), unchanged from figshare item
